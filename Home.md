@@ -34,4 +34,7 @@ A [Webáruház készítés tananyag](http://webfejlesztes.gtportal.eu/) külön 
 * [Kasuba webáruház](https://www.w3plaza.hu/kasuba/) (Kasuba Shop)
 
 ## Hogy lehet webáruházat legegyszerűbben indítani?
+Ha gyorsan szeretne mobilbarát, felhasználóbarát és egyszerűen kezelhető webáruházat indítani több lehetősége is van:
+* [Bérelhető webshop](https://www.w3plaza.hu/?f0=berelheto_webshop_(2000ft))
+
 
