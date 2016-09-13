@@ -3,7 +3,13 @@
 A W3 Free Shop középiskolai (mára szakgimnáziumi) oktatáshoz készül, de szabadon letölthető és használható **GNU General Public License v3** alatt, a forrásra mutató link elhelyezésével az oldalon.
 
 ## A projekt webhelye
-A **W3 Free Shop** megtekinhető működés közben [w3freeshop.hu](http://w3freeshop.hu/) webhelyen
+A **W3 Free Shop** megtekinhető működés közben [w3freeshop.hu](http://w3freeshop.hu/) webhelyen.
+
+### Főbb menüpontjai
+* W3 Free Shop bemutatása
+* Letöltés, telepítés
+* W3 Free Shop kezelése
+* Működő webáruházak
 
 
 ## A W3 Free Shop felépítésének, működésének bemutatása
