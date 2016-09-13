@@ -27,7 +27,11 @@ A [Webáruház készítés tananyag](http://webfejlesztes.gtportal.eu/) külön 
 * Webáruház feltöltése
 
 ## Hol használják?
+**W3 Free Shop** alapokon működő, de továbbfejlesztett webáruházak és pláza:
 * [Online pláza kisvállalkozásoknak](https://www.w3plaza.hu/)  (W3 Pláza)
-* [Bútor webáruház](https://www.lineaflex-butor.hu/)
-* [Játék webáruház](https://www.metalauto.hu/)
-* [Kasuba webáruház](https://www.w3plaza.hu/kasuba/)
+* [Bútor webáruház](https://www.lineaflex-butor.hu/) (Lineaflex-bútor)
+* [Játék webáruház](https://www.metalauto.hu/) (Metál autó)
+* [Kasuba webáruház](https://www.w3plaza.hu/kasuba/) (Kasuba Shop)
+
+## Hogy lehet webáruházat legegyszerűbben indítani?
+
