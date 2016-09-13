@@ -26,4 +26,6 @@ A [Webáruház készítés tananyag](http://webfejlesztes.gtportal.eu/) külön 
 * Webáruház adminisztráció
 * Webáruház feltöltése
 
+## Hol használják?
+[Online pláza kisvállalkozásoknak](https://www.w3plaza.hu/)  (W3 Pláza)
 
