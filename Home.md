@@ -3,7 +3,7 @@
 A W3 Free Shop középiskolai (mára szakgimnáziumi) oktatáshoz készül, de szabadon letölthető és használható **GNU General Public License v3** alatt, a forrásra mutató link elhelyezésével az oldalon.
 
 ## A projekt webhelye
-A **W3 Free Shop** megtekinhető működés közben [w3freeshop.hu](http://w3freeshop.hu/) webhelyen.
+A **W3 Free Shop** megtekinthető működés közben [w3freeshop.hu](http://w3freeshop.hu/) webhelyen.
 
 ### Főbb menüpontjai
 * W3 Free Shop bemutatása
@@ -13,7 +13,7 @@ A **W3 Free Shop** megtekinhető működés közben [w3freeshop.hu](http://w3fre
 
 
 ## A W3 Free Shop felépítésének, működésének bemutatása
-A [Webáruház készítés tananyag](http://webfejlesztes.gtportal.eu/) külön fejelezben, részletesen bemutatja a W3 Free Shop webáruház szoftver felépítését és működését.
+A [Webáruház készítés tananyag](http://webfejlesztes.gtportal.eu/) külön fejezetben, részletesen bemutatja a W3 Free Shop webáruház szoftver felépítését és működését.
 
 ### Főbb témakörei
 * Webáruház adatbázisa
@@ -27,5 +27,7 @@ A [Webáruház készítés tananyag](http://webfejlesztes.gtportal.eu/) külön 
 * Webáruház feltöltése
 
 ## Hol használják?
-[Online pláza kisvállalkozásoknak](https://www.w3plaza.hu/)  (W3 Pláza)
-
+* [Online pláza kisvállalkozásoknak](https://www.w3plaza.hu/)  (W3 Pláza)
+* [Bútor webáruház](https://www.lineaflex-butor.hu/)
+* [Játék webáruház](https://www.metalauto.hu/)
+* [Kasuba webáruház](https://www.w3plaza.hu/kasuba/)
