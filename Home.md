@@ -15,4 +15,15 @@ A **W3 Free Shop** megtekinhető működés közben [w3freeshop.hu](http://w3fre
 ## A W3 Free Shop felépítésének, működésének bemutatása
 A [Webáruház készítés tananyag](http://webfejlesztes.gtportal.eu/) külön fejelezben, részletesen bemutatja a W3 Free Shop webáruház szoftver felépítését és működését.
 
+### Főbb témakörei
+* Webáruház adatbázisa
+* Webáruház telepítő
+* Webáruház szerkezete
+* Webáruház menü
+* Weboldalak megjelenítése
+* Felhasználókezelés
+* Megrendelések kezelése
+* Webáruház adminisztráció
+* Webáruház feltöltése
+
 
