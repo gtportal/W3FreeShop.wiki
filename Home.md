@@ -33,8 +33,13 @@ A [Webáruház készítés tananyag](http://webfejlesztes.gtportal.eu/) külön 
 * [Játék webáruház](https://www.metalauto.hu/) (Metál autó)
 * [Kasuba webáruház](https://www.w3plaza.hu/kasuba/) (Kasuba Shop)
 
+## Hol található a továbbfejlesztett változat leírása?
+[Webáruház kézkönyv](https://www.w3plaza.hu/?f0=webaruhaz_kezkonyv) (W3 Pláza)
+
 ## Hogy lehet webáruházat legegyszerűbben indítani?
 Ha gyorsan szeretne mobilbarát, felhasználóbarát és egyszerűen kezelhető webáruházat indítani több lehetősége is van:
-* [Bérelhető webshop](https://www.w3plaza.hu/?f0=berelheto_webshop_(2000ft))
+* [Bérelhető webshop](https://www.w3plaza.hu/?f0=berelheto_webshop_(2000ft)) (W3 Pláza)
+* [Webshop azonnal](https://www.w3plaza.hu/?f0=webshop_azonnal) (W3 Pláza)
+* [Egyedi webshop készítése](https://www.w3plaza.hu/?f0=egyedi_webshop_keszitese) (W3 Pláza)
 
 
